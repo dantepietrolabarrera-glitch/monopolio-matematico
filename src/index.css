@@ -1,0 +1,58 @@
+@import "katex/dist/katex.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #060d06;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1628;
+}
+::-webkit-scrollbar-thumb {
+  background: #22c55e40;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #22c55e80;
+}
+
+/* KaTeX overrides for dark theme */
+.katex {
+  color: #e2e8f0 !important;
+}
+.katex-display {
+  margin: 0 !important;
+}
+
+/* Glow utilities */
+.text-neon-green {
+  color: #00ff88;
+}
+.text-neon-cyan {
+  color: #00ffff;
+}
+.text-neon-gold {
+  color: #ffd700;
+}
